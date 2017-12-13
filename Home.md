@@ -10,7 +10,7 @@
 
 ## Development tips for ansible
 
-[Keep the return value as simple as we can](https://github.com/ansible/ansible/pull/32589#discussion_r156561302)
+Keep the return value as simple as we can, because the [listed reason](https://github.com/ansible/ansible/pull/32589#discussion_r156561302)
 
 ## Sync from the Ansible/ansible repo
 
