@@ -1,5 +1,17 @@
 # Ansible Azure module development
 
+## Notification from Ansible/ansible
+
+* [Module bug report](https://github.com/ansible/ansible/issues?q=is%3Aopen+is%3Aissue+label%3Aazure+label%3Abug_report+label%3Amodule)
+* [Inventory bug report](https://github.com/ansible/ansible/issues?q=is%3Aopen+is%3Aissue+label%3Aazure+label%3Abug_report+label%3Ainventory)
+* [Feature request](https://github.com/ansible/ansible/issues?q=is%3Aopen+is%3Aissue+label%3Aazure+label%3Amodule+label%3Afeature_idea)
+* [Module bug fix pull request](https://github.com/ansible/ansible/pulls?q=is%3Aopen+is%3Apr+label%3Aazure+label%3Abugfix_pull_request+label%3Amodule)
+* [Inventory bug fix pull request](https://github.com/ansible/ansible/pulls?q=is%3Aopen+is%3Apr+label%3Aazure+label%3Abugfix_pull_request+label%3Ainventory)
+
+## Development tips for ansible
+
+[Keep the return value as simple as we can](https://github.com/ansible/ansible/pull/32589#discussion_r156561302)
+
 ## Sync from the Ansible/ansible repo
 
 It now uses Travis-CI to run a auto sync job every day to sync changes from Ansible/ansible repos' devel branch to this devel branch.
@@ -17,11 +29,3 @@ It uses Travis CI to run all the ansible azure module's integration test in [one
 
 Because of the time limit of CI platform, it runs integration tests in several jobs in the one build. Each job has an `id` to identify which sequence of test in the test list should run. At the very beginning, it contains 3 jobs, and each job runs 8 integration test.
 **If the number of integration test is increase out of range, add another [`id in matrix`](https://github.com/VSChina/ansible/blob/integration/.travis.yml#L11)**
-
-## Notification from Ansible/ansible
-
-* [Module bug report](https://github.com/ansible/ansible/issues?q=is%3Aopen+is%3Aissue+label%3Aazure+label%3Abug_report+label%3Amodule)
-* [Inventory bug report](https://github.com/ansible/ansible/issues?q=is%3Aopen+is%3Aissue+label%3Aazure+label%3Abug_report+label%3Ainventory)
-* [Feature request](https://github.com/ansible/ansible/issues?q=is%3Aopen+is%3Aissue+label%3Aazure+label%3Amodule+label%3Afeature_idea)
-* [Module bug fix pull request](https://github.com/ansible/ansible/pulls?q=is%3Aopen+is%3Apr+label%3Aazure+label%3Abugfix_pull_request+label%3Amodule)
-* [Inventory bug fix pull request](https://github.com/ansible/ansible/pulls?q=is%3Aopen+is%3Apr+label%3Aazure+label%3Abugfix_pull_request+label%3Ainventory)
