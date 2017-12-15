@@ -1,0 +1,5 @@
+* [Module bug report](https://github.com/ansible/ansible/issues?q=is%3Aopen+is%3Aissue+label%3Aazure+label%3Abug_report+label%3Amodule)
+* [Inventory bug report](https://github.com/ansible/ansible/issues?q=is%3Aopen+is%3Aissue+label%3Aazure+label%3Abug_report+label%3Ainventory)
+* [Feature request](https://github.com/ansible/ansible/issues?q=is%3Aopen+is%3Aissue+label%3Aazure+label%3Amodule+label%3Afeature_idea)
+* [Module bug fix pull request](https://github.com/ansible/ansible/pulls?q=is%3Aopen+is%3Apr+label%3Aazure+label%3Abugfix_pull_request+label%3Amodule)
+* [Inventory bug fix pull request](https://github.com/ansible/ansible/pulls?q=is%3Aopen+is%3Apr+label%3Aazure+label%3Abugfix_pull_request+label%3Ainventory)
