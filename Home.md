@@ -10,7 +10,8 @@
 
 ## Development tips for ansible
 
-* Keep the return value as simple as we can, because the [listed reason](https://github.com/ansible/ansible/pull/32589#discussion_r156561302)
+* [Document syntax](http://docs.ansible.com/ansible/latest/dev_guide/developing_modules_documenting.html#formatting-options)
+* Keep the return value as simple as we can in `create`/`update` module, because the [listed reason](https://github.com/ansible/ansible/pull/32589#discussion_r156561302). The fact-module return value should show details.
 
 ## Sync from the Ansible/ansible repo
 
