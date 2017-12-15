@@ -11,7 +11,10 @@
 ## Development tips for ansible
 
 * [Document syntax](http://docs.ansible.com/ansible/latest/dev_guide/developing_modules_documenting.html#formatting-options)
-* Keep the return value as simple as we can in `create`/`update` module, because the [listed reason](https://github.com/ansible/ansible/pull/32589#discussion_r156561302). The fact-module return value should show details.
+  > These formatting functions are U() for URLs, I() for option names, C() for files and option values and M() for module names. Module names should be specified as M(module) to create a link to the online documentation for that module.
+
+* Keep the return value as simple as we can in `create`/`update` module, because the [listed reason](https://github.com/ansible/ansible/pull/32589#discussion_r156561302).
+  > The module should have an `_instance_to_dict` function, to flatten the instance to dict. It should keep the simplest information. The fact-module return value should show details, using `as_dict()` from SDK.
 
 ## Sync from the Ansible/ansible repo
 
