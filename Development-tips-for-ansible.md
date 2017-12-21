@@ -11,7 +11,10 @@ Find the reason from [this link](https://github.com/ansible/ansible/pull/32589#d
 ## Send PR to change log after new module merged
 Raise a PR to add new merged module to the changelog for new version: https://github.com/ansible/ansible/blob/devel/CHANGELOG.md.
 
-## Add comment "ready_for_review" when you submit a new PR or change files according to comments
+## How does Ansible bot work?
+https://github.com/ansible/ansibullbot/blob/master/ISSUE_HELP.md
+Add comment "ready_for_review" when you submit a new PR or change files according to comments.
+Two "ship it" from maintainers for current module can trigger code merge. But if any change against "certified" module requires the approval from Ansible core team members. 
 
 ## Community Working Group
 https://github.com/ansible/community/tree/master/group-azure
