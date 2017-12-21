@@ -10,3 +10,11 @@ Find the reason from [this link](https://github.com/ansible/ansible/pull/32589#d
 
 ## Send PR to change log after new module merged
 Raise a PR to add new merged module to the changelog for new version: https://github.com/ansible/ansible/blob/devel/CHANGELOG.md.
+
+## Add comment "ready_for_review" when you submit a new PR or change files according to comments
+
+## Community Working Group
+https://github.com/ansible/community/tree/master/group-azure
+Join weekly Azure working group meeting on 8am of each Thursday. Be prepared with topics you want to discuss. 
+
+
