@@ -13,11 +13,14 @@ Raise a PR to add new merged module to the changelog for new version: https://gi
 
 ## How does Ansible bot work?
 https://github.com/ansible/ansibullbot/blob/master/ISSUE_HELP.md
+
 Add comment "ready_for_review" when you submit a new PR or change files according to comments.
+
 Two "ship it" from maintainers for current module can trigger code merge. But if any change against "certified" module requires the approval from Ansible core team members. 
 
 ## Community Working Group
 https://github.com/ansible/community/tree/master/group-azure
+
 Join weekly Azure working group meeting on 8am of each Thursday. Be prepared with topics you want to discuss. 
 
 
