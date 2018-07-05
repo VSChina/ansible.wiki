@@ -113,14 +113,14 @@ Below the documentation part, you also need add `EXAMPLES` and `RETURN`. Both of
 * return  should have a sample of the return value when calling `present`.
 
 # New added facts module
-The facts module never make change(create/delete/update) resource in the cloud. It is a search module to should the resource with name, resource group. Or list resources under a  resource group/subscription.
+The facts module never make change(create/delete/update) to resource in the cloud. It is a search module to show the resource with name, resource group. Or list resources under a resource group/subscription.
 
 Facts module's return value should be
 
-```json
+```js
 {
     "instance_facts": [
-        /* details of the instance */ 
+        // details of the instance
         {
             "id" : "/subscription/XXXXXXX/XXXX/XXX/XXXX",
             "name": "XXXX",
