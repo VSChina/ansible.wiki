@@ -1,4 +1,3 @@
-# Do you have azure>=2.0.0 installed? No module named XXXX
 ## Problem description
 
 When running ansible or ansible-playbook with azure modules, youm may meet error message *"Do you have azure>=2.0.0 installed? No module named XXXX"*.
