@@ -156,7 +156,7 @@ availability_set:
    version_added: "2.5"
 ```
 
-Your new added feature should not break current integration test cases. That means you cannot modify all the existing test to skip the compatible test.
+Your new added feature should not break current integration test cases. That means you cannot modify all the existing test to skip the compatible test. Refer [Integration test](#integration-test) for more test details.
 
 # Bugfix pull request
 
