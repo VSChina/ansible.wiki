@@ -147,7 +147,16 @@ If you want to implement some new feature for existing module, you should not br
 
 With above rules, if you add a new option, besides the code, you should also add the **documentation**, **sample** and **Return**. Refer [Documentation](#documentation) part to see the detail. For new added option, the option should contain `version_added` part to indicate the smallest version this module been added.
 
-Your new added feature should not break current integration test cases. That means you cannot modify all the existing test to skip the compatiable test.
+Here is a sample documentation of the new added option:
+
+```yml
+availability_set:
+   description:
+       - Name or ID of an existing availability set to add the VM to.
+   version_added: "2.5"
+```
+
+Your new added feature should not break current integration test cases. That means you cannot modify all the existing test to skip the compatible test.
 
 # Bugfix pull request
 
