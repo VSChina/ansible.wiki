@@ -1,1 +1,35 @@
-> Find TOC at the right side
+# FAQ
+- [Do you have azure =2.0.0 installed? No module named XXX](https://github.com/VSChina/ansible/wiki/1-FAQ:-Do-you-have-azure-=2.0.0-installed%3F-No-module-named-XXX)
+
+# CONTRIBUTING
+
+- [Functional  contribution](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#functional--contribution)
+- [Setup development environment](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#setup-development-environment)
+- [Coding style](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#coding-style)
+- [Create Pull Request](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#create-pull-request)
+  * [Before you create a pull request](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#before-you-create-a-pull-request)
+  * [When you create a PR](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#when-you-create-a-pr)
+- [New added resource module](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#new-added-resource-module)
+  * [Where to position the new module file](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#where-to-position-the-new-module-file)
+  * [Code implementation](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#code-implementation)
+  * [Package dependency](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#package-dependency)
+  * [Documentation](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#documentation)
+  * [Sample](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#sample)
+- [New added facts module](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#new-added-facts-module)
+- [Feature Pull request](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#feature-pull-request)
+- [Bugfix pull request](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#bugfix-pull-request)
+- [Integration test](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#integration-test)
+  * [Add package dependency for test](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#add-package-dependency-for-test)
+  * [Where to add integration test](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#where-to-add-integration-test)
+  * [Test cases](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#test-cases)
+- [Backport PR](https://github.com/VSChina/ansible/wiki/2-CONTRIBUTING#backport-pr)
+
+# MAINTAINER
+- [Owership for Ansible work](https://github.com/VSChina/ansible/wiki/3-MAINTAINER#owership-for-ansible-work)
+- [Search items from Ansible](https://github.com/VSChina/ansible/wiki/3-MAINTAINER#search-items-from-ansible)
+- [Sync from the Ansible ansible repo](https://github.com/VSChina/ansible/wiki/3-MAINTAINER#sync-from-the-ansible-ansible-repo)
+    + [Auto sync](https://github.com/VSChina/ansible/wiki/3-MAINTAINER#auto-sync)
+    + [Need force update(sync) the VSChina/Ansible repo](https://github.com/VSChina/ansible/wiki/3-MAINTAINER#need-force-update-sync--the-vschina-ansible-repo)
+- [Auto run integration test for all azure modules](https://github.com/VSChina/ansible/wiki/3-MAINTAINER#auto-run-integration-test-for-all-azure-modules)
+    + [Use Travis CI to run integration test](https://github.com/VSChina/ansible/wiki/3-MAINTAINER#use-travis-ci-to-run-integration-test)
+    + [Scale the test on Travis CI](https://github.com/VSChina/ansible/wiki/3-MAINTAINER#scale-the-test-on-travis-ci)
