@@ -9,14 +9,14 @@
     + [Scale the test on Travis CI](#scale-the-test-on-travis-ci)
 
 # Owership for Ansible work
-* [Ansible Cloud Modules for Azure](https://github.com/ansible/ansible/tree/devel/lib/ansible/modules/cloud/azure) - Owner: @yuwzho @zikalino
-* [Ansible CI](https://travis-ci.org/VSChina/ansible) - Owner: @yuwzho
+* [Ansible Cloud Modules for Azure](https://github.com/ansible/ansible/tree/devel/lib/ansible/modules/cloud/azure) - Owner: @[yuwzho](https://github.com/yuwzho) @[zikalino](https://github.com/zikalino)
+* [Ansible CI](https://travis-ci.org/VSChina/ansible) - Owner: @[yuwzho](https://github.com/yuwzho)
 * [Ansible Playbook Role to release latest Azure Module](https://galaxy.ansible.com/Azure/azure_preview_modules) - Owner:
-* [Ansible Playbook Sample](https://github.com/Azure-Samples/ansible-playbooks) - Owner: @zikalino
-* [Ansible Extension](https://marketplace.visualstudio.com/items?itemName=vscoss.vscode-ansible)  - Owner: @yungezz
-* [Ansible on CloudShell](https://shell.azure.com) - Owner: @yuwzho
-* [Ansible Landing Page](https://docs.microsoft.com/en-us/azure/ansible/) - Owner: @kyliel
-* [Ansible Community Working group](https://github.com/ansible/community/tree/master/group-azure) - Owner: Kylie
+* [Ansible Playbook Sample](https://github.com/Azure-Samples/ansible-playbooks) - Owner: @[zikalino](https://github.com/zikalino)
+* [Ansible Extension](https://marketplace.visualstudio.com/items?itemName=vscoss.vscode-ansible)  - Owner: @[yungezz](https://github.com/yungezz)
+* [Ansible on CloudShell](https://shell.azure.com) - Owner: @[yuwzho](https://github.com/yuwzho)
+* [Ansible Landing Page](https://docs.microsoft.com/en-us/azure/ansible/) - Owner: @[kyliel](https://github.com/kyliel)
+* [Ansible Community Working group](https://github.com/ansible/community/tree/master/group-azure) - Owner: @[kyliel](https://github.com/kyliel)
 
 # Search items from Ansible
 * [Module bug report](https://github.com/ansible/ansible/issues?q=is%3Aopen+is%3Aissue+label%3Aazure+label%3Abug_report+label%3Amodule)
