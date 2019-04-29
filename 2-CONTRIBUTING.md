@@ -130,12 +130,6 @@ Facts module's return value should be
 }
 ```
 
-The instance detail should be dict has the same structure as resource module's parameter. Here is a suggestion:
-```python
-from nsible.modules.cloud.azure.azure_rm_XXX import instance_to_dict
-```
-calling the `instance_to_dict` for each instance, to keep the same structure as resource module.
-
 Facts module should also contain **documentation**, **example** and **return** part at the head of the file. Refer [Documentation](#documentation) part to see the detail.
 
 # Feature Pull request
