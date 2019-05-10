@@ -2,9 +2,9 @@
 
 When running ansible or ansible-playbook with azure modules, youm may meet error message *"Do you have azure>=2.0.0 installed? No module named XXXX"*.
 
-Actually you have already installed the Azure SDK libraries when installing `ansible[azure]` modules.
-
 ## Root cause
+The cause may be one of the following:
+1. Your installation dependency doesn't match the Ansible requirement.
 
 1. The libraries is installed by pip3 and under python 3.XXXX folder, but ansible uses python 2 to load libraries.
 
@@ -25,7 +25,7 @@ Actually you have already installed the Azure SDK libraries when installing `ans
    pip freeze
    ```
 
-1. Check whether the package path is in the PYTHONPATH:
+1. Check whether the package path is in the `PYTHONPATH`:
 
     1. check your python sys path:
 
@@ -44,7 +44,8 @@ Actually you have already installed the Azure SDK libraries when installing `ans
         ```bash
         export PYTHONPATH=PYTHONPATH:<path found in previous step>
         ```
-1. Your `azure.mgmt.XXX` is installed in different path from other azure mgmt packages.
+
+1. Your `azure.mgmt.XXX` is installed in different path from other azure mgmt packages. Here use `azure.mgmt.web` as an example, replace `web` to your library.
     1. find the `azure/mgmt/web` path by `sudo find / | grep "azure/mgmt/web"`, and note it as `web_path` 
     
     1. enter python bash by typing `python`
