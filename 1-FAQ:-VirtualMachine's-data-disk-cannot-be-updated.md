@@ -3,3 +3,5 @@ Till to version v2.8.x, [`azure_rm_virtualmachine`](https://docs.ansible.com/ans
 In `azure_rm_manageddisk` module, the `managed_by` option can attach/detach the disk to a VM with cache option as `attach_caching`.
 * If both of this option are not defined, nothing will be changed.
 * If user wants to detach the disk to a VM, explicitly set the `managed_by` to empty string `''`.
+
+Example can be found at: [Sample playbook](https://github.com/ansible/ansible/blob/69ca89858c9a36cdde9d262ca5361dfec8c89b7d/test/integration/targets/azure_rm_manageddisk/tasks/main.yml#L366-L410)
