@@ -1,2 +1,3 @@
 - [Do you have azure =2.0.0 installed? No module named XXX](https://github.com/VSChina/ansible/wiki/1-FAQ:-Do-you-have-azure-=2.0.0-installed%3F-No-module-named-XXX)
 - [Azure modules fail on Windows host](https://github.com/VSChina/ansible/wiki/1-FAQ:-Azure-modules-fail-on-Windows-host)
+- [Integers being passed as string](https://github.com/VSChina/ansible/wiki/1-FAQ:-Integers-being-passed-as-string)
