@@ -8,3 +8,6 @@
 
 ## Virtual machine
 - [Virtual machine data disk cannot be updated](https://github.com/VSChina/ansible/wiki/1-FAQ:-VirtualMachine's-data-disk-cannot-be-updated)
+
+## Web app
+- [azure_rm_webapp error Conflict](https://github.com/VSChina/ansible/wiki/1-FAQ:-azure_rm_webapp-met-error-%22Conflict%22)
