@@ -12,6 +12,7 @@
 ](https://github.com/VSChina/ansible/wiki/1-FAQ:-VirtualMachine-created-with-storage-blob)
 - [VirtualMachine created with managed disk](https://github.com/VSChina/ansible/wiki/1-FAQ:-VirtualMachine-created-with-managed-disk)
 - [Virtual machine data disk cannot be updated](https://github.com/VSChina/ansible/wiki/1-FAQ:-VirtualMachine's-data-disk-cannot-be-updated)
+- [VirtualMachine: generalize VM](https://github.com/VSChina/ansible/wiki/1-FAQ:-VirtualMachine:-generalize-VM)
 
 ## Networking
 - <a href="https://github.com/VSChina/ansible/wiki/1-FAQ:-azure_rm_networkinterface-TypeError:-__init__()-takes-exactly-1-argument-(2-given">azure_rm_networkinterface TypeError: \_\_init__() takes exactly 1 argument (2 given)</a>
