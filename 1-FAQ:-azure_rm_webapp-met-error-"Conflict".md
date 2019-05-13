@@ -1,0 +1,1 @@
+When module `azure_rm_webapp` to create web app, returning "Conflict", one of possible reason is that `name` of web app conflict with existing web app name. Please rename to retry.
